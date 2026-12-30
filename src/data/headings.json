@@ -233,5 +233,6 @@
   {"id": "conduct", "text": "Using AI agents to speed up ERP changes and SAP migrations, after a $100M round at $1.35B.", "date": "2026-12-10", "source": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/"},
   {"id": "all-purpose", "text": "Building tools to design and run swarms of AI agents, after raising $180M at over $1B.", "date": "2026-12-15", "source": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/"},
   {"id": "irregular", "text": "Running simulated cyberattacks to test frontier models for big labs, after a $200M round at $1.5B.", "date": "2026-12-15", "source": "https://aiweekly.co/alerts/irregular-raises-200m-at-15b-to-expand-red-team-testing-for-frontier-ai-labs"},
-  {"id": "pigment", "text": "Selling AI-native business planning software, now in exclusive talks to be bought by SAP for about $3B.", "date": "2026-12-22", "source": "https://aiweekly.co/alerts/sap-enters-3b-exclusive-talks-for-ai-planner-pigment"}
+  {"id": "pigment", "text": "Selling AI-native business planning software, now in exclusive talks to be bought by SAP for about $3B.", "date": "2026-12-22", "source": "https://aiweekly.co/alerts/sap-enters-3b-exclusive-talks-for-ai-planner-pigment"},
+  {"id": "robbyant", "text": "Ant Group's robotics spinout is putting its $840M Series A into embodied foundation models and commercial robot deployment.", "date": "2026-12-29", "source": "https://insideai.news/news/robotics/robbyant-funding-round/17809/"}
 ]
